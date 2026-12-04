@@ -88,9 +88,8 @@ channel without adding preview-channel machinery. GitHub also recommends
 
 ## Build and smoke-test
 
-Native installs and Enso Cloud consume the same bundle: a wheel, exact dependency versions
-exported from `uv.lock`, a manifest, and a self-contained shell installer. Cloud base images
-supply operating-system tools; installing a pinned bundle keeps application releases separate.
+Each release is one installable bundle: a wheel, exact dependency versions exported from
+`uv.lock`, a manifest, and a self-contained shell installer.
 
 The following values are examples, not live deployment configuration. Set the version to match
 package metadata and choose the real release repository only when preparing a publication:

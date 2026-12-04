@@ -86,7 +86,6 @@ standalone release installer.
 
 ## Documentation
 
-The [docs site](https://ensobot.ai/docs/) provides readable guides and worked examples.
 The pages here own technical behavior, configuration contracts, and development guidance.
 
 - [Concepts](docs/concepts.md) — the starting point and how Enso fits together.
@@ -98,6 +97,7 @@ The pages here own technical behavior, configuration contracts, and development 
 - [Customization and skills](docs/customizing.md) and [browser setup](docs/browser.md) —
   instructions, the official skill catalog, and Playwright sessions and profiles.
 - [Web viewer](docs/web.md) and [CLI reference](docs/cli.md) — seeing and operating Enso.
+- [Retired services](docs/retired.md) — Enso Cloud and the former ensobot.ai site.
 
 ## Contributing
 

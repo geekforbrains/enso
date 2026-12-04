@@ -295,9 +295,8 @@ pairing, input validation, safe file handling, and action authorization still ap
 `ENSO_WORKSPACE` selects context; it does not restrict configuration writes or authenticate
 an agent. Processes with filesystem access can write configuration directly.
 
-The bundled `enso-security` skill guides agents through these responsibilities. The
-[public security guide](https://ensobot.ai/docs/security/) is maintained separately; this
-page owns the current Enso behavior.
+The bundled `enso-security` skill guides agents through these responsibilities; this page
+owns the current Enso behavior.
 
 ## Providers
 
